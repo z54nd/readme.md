@@ -4,8 +4,8 @@
 
 **JavaScript Developer** • **Web Developer** • **Discord Bot Builder**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://z54nds-portfolio.vercel.app)
-[![Kyvora](https://img.shields.io/badge/Kyvora-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://kyvora.cc)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://canva.link/uc8mixecwuvqev2)
+[![Kyvora](https://www.kyvora.cc/assets/aistudio/cropped_circle_image_2__b3ba9ffb.png)
 
 </div>
 
