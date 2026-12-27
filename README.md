@@ -2,11 +2,6 @@
 
 # Hey, I'm Z54ND <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
-**JavaScript Developer** • **Web Developer** • **Discord Bot Builder**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://canva.link/uc8mixecwuvqev2)
-[![Kyvora](https://www.kyvora.cc/assets/aistudio/cropped_circle_image_2__b3ba9ffb.png)
-
 </div>
 
 ## About Me
