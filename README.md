@@ -31,6 +31,4 @@ A project I'm actively building and developing.
 
 **Thanks for visiting my profile!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=6,11,20" />
-
 </div>
